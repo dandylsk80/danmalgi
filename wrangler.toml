@@ -10,3 +10,8 @@ crons = ["0 3 * * *"]
 binding = "DB"
 database_name = "allcare_stats"
 database_id = "d53a86d3-c541-4a3d-9358-bca98b1f71b4"
+
+# www 는 워커가 https://danmalgi.com 같은 경로로 301 (DNS: www CNAME danmalgi.com, Proxied — 2026-12-06). 루트는 대시보드 커스텀 도메인.
+[[routes]]
+pattern = "www.danmalgi.com/*"
+zone_name = "danmalgi.com"
